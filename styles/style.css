@@ -1,17 +1,11 @@
-/*
 
-В связи с тем, что макет, согласно фигме, на данный момент не адаптируемый, и его размер зафиксирован максимальной
-шириной в 1440px, пока что добавлен специальный класс для фиксированной ширины контейнера
-удобный для проверки pixel perfect. В дальнейшем, при адаптации, этот класс будет удален.
-
-*/
 
 .not-responsive-static-layout {
   max-width: 1440px;
   margin: auto;
 }
 
-/* #region Начало вспомогательных классов  */
+
 
 .no-wrap {
   white-space: nowrap;
@@ -43,9 +37,7 @@
   text-align: right;
 }
 
-/* #endregion Конец вспомогательных классов  */
 
-/* #region Начало вспомогательных компонентов  */
 
 .overlay {
   position: absolute;
@@ -83,9 +75,6 @@
   transform: scale(1.03);
 }
 
-/* #endregion Конец вспомогательных компонентов  */
-
-/* #region Начало блока header  */
 
 .header {
   display: grid;
@@ -151,9 +140,7 @@
   text-underline-offset: 7px;
 }
 
-/* #endregion Конец блока header */
 
-/* #region Начало блока cover  */
 
 .cover {
   position: relative;
@@ -195,20 +182,6 @@
   word-spacing: 18px;
 }
 
-/* #endregion Конец блока cover */
-
-/*
-
-!Стоит отметить, что дальше в коде идут странные большие отступы сверху у блоков секций:
-
-Данный отступ сверху так как в целом нет других классов у main
-которые могли бы по сути задавать поля для блоков. Те можно
-считать что они полностью независимые блоки???, иначе
-если бы например был main__section или чот такое можно было бы задать margin
-
-*/
-
-/* #region Начало блока lots  */
 
 .lots {
   padding: 179px 50px 50px 50px;
@@ -250,9 +223,6 @@
   text-underline-offset: 7px;
 }
 
-/* #endregion Конец блока lots */
-
-/* #region Начало компонента card */
 
 .card-link {
   display: block;
@@ -313,9 +283,6 @@
   line-height: 120%;
 }
 
-/* #endregion Конец компонента card */
-
-/* #region Начало блока about  */
 
 .about {
   display: grid;
@@ -358,10 +325,6 @@
 .about__text:not(:last-of-type) {
   margin-bottom: 25px;
 }
-
-/* #endregion Конец блока about */
-
-/* #region Начало блока footer  */
 
 .footer {
   display: grid;
@@ -420,5 +383,3 @@
   max-width: 240px;
   list-style: none;
 }
-
-/* #endregion Конец блока footer */
